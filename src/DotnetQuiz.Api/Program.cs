@@ -38,4 +38,4 @@ app.MapPost("/api/quizzes/submit", (SubmitQuizRequest request, QuizGrader grader
 app.Run();
 
 // Exposes the entry point for future ASP.NET Core integration tests.
-public partial class Program;
+public partial class Program { }
